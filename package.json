@@ -1,0 +1,11 @@
+{
+  "name": "xingpan-prototype",
+  "version": "0.2.0",
+  "private": true,
+  "description": "星畔 · 自闭症儿童生活支持与自主表达系统（网页原型）",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  }
+}
